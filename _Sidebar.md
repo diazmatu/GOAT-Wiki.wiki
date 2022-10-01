@@ -1,6 +1,6 @@
 * [Home](https://github.com/diazmatu/GOAT-Wiki/wiki)
 
-> *  [GOAT]([https://github.com/diazmatu/GOAT-Wiki/wiki#goat)
+> *  [GOAT](https://github.com/diazmatu/GOAT-Wiki/wiki#goat)
 > *  [Motivación]([https://github.com/diazmatu/GOAT-Wiki/wiki##-motivación)
 > *  [Objetivo]([https://github.com/diazmatu/GOAT-Wiki/wiki##-objetivo)
 > *  [Publico]([https://github.com/diazmatu/GOAT-Wiki/wiki##-publico)
