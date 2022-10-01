@@ -1,13 +1,25 @@
 # Casos de uso
 
 * A
-`Caso`
+
+```plaintext
+Caso
+````
 
 * B
-`Caso`
+
+```plaintext
+Caso
+````
 
 * C
-`Caso`
+
+```plaintext
+Caso
+````
 
 * D
-`Caso`
+
+```plaintext
+Caso
+````
