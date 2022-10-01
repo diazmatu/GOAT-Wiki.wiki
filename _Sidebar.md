@@ -1,1 +1,2 @@
-* [https://github.com/diazmatu/GOAT-Wiki/wiki](Home)
+* [Home]([https://github.com/diazmatu/GOAT-Wiki/wiki)
+
