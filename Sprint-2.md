@@ -29,3 +29,5 @@ El usuario al ingresar a cualquiera de los componentes puede ver todos los datos
 ```plaintext
 El usuario al ingresar a cualquiera de los componentes puede navegar infinitamente por todos los componentes que contengan algun tipo de realcion Torneos <-> Equipos <-> Jugadores/as y todos estos con sus Partidos.
 ````
+
+![Use Case](https://github.com/diazmatu/GOAT-Wiki/blob/main/Use%20Cases/Sprint%202.png)
