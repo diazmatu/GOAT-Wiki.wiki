@@ -14,4 +14,4 @@
 
 * [Sprint-3](https://github.com/diazmatu/GOAT-Wiki/wiki/Sprint-3)
 
-* [Sprint-3](https://github.com/diazmatu/GOAT-Wiki/wiki/Sprint-4)
+* [Sprint-4](https://github.com/diazmatu/GOAT-Wiki/wiki/Sprint-4)
